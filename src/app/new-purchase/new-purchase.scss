@@ -1,0 +1,7 @@
+@use 'variables' as *;
+
+.form-container {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    gap: $gap-xxl;
+}

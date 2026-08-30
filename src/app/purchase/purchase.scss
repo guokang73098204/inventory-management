@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+.purchase-app {
+    margin: 50px;
+    display: flex;
+    // flex-direction: row;
+    flex-wrap: wrap;    
+    gap: $gap-xl
+}
+
+.purchase-card {
+    min-width: 180px;
+    padding: 10px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);    
+}
+
+.detail-label {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 14px
+}
+
+.detail-value {
+    font-weight: 500;
+}
+
+.purchase-btn {
+    margin: 50px;
+}
